@@ -1,0 +1,13 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First HTML on GitHub</title>
+</head>
+<body>
+    <h1>Hello, GitHub World!</h1>
+    <p>This is a simple HTML file.</p>
+    <p>* password="P@ss12345678!"</p>
+    <p>* api_key="e87b1576-1371-4e8c-a484-514edf97290f"</p>
+</body>
+</html>
